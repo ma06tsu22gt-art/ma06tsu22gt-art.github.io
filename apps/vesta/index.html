@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ヴェスタ・コール｜宇宙戦艦の3D宇宙戦闘（Android・無料）｜STEAM BASE</title>
+<meta name="description" content="最後に残った旧式の航空戦艦を操り、艦載機と仲間のクルーで機械艦隊に立ち向かう3D宇宙戦闘。（Android のみ・基本無料）">
+<link rel="canonical" href="https://ma06tsu22gt-art.github.io/apps/vesta/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ヴェスタ・コール｜STEAM BASE">
+<meta property="og:description" content="最後に残った旧式の航空戦艦を操り、艦載機と仲間のクルーで機械艦隊に立ち向かう3D宇宙戦闘。（Android のみ・基本無料）">
+<meta property="og:url" content="https://ma06tsu22gt-art.github.io/apps/vesta/">
+<meta property="og:image" content="https://ma06tsu22gt-art.github.io/img/apps/vesta_card.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ヴェスタ・コール", "alternateName": "Vesta Call", "operatingSystem": "Android", "applicationCategory": "GameApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "url": "https://ma06tsu22gt-art.github.io/apps/vesta/", "installUrl": "https://play.google.com/store/apps/details?id=com.mashi.vestacall", "image": "https://ma06tsu22gt-art.github.io/img/apps/vesta_icon.png", "description": "最後に残った旧式の航空戦艦を操り、艦載機と仲間のクルーで機械艦隊に立ち向かう3D宇宙戦闘。（Android のみ・基本無料）", "author": {"@type": "Organization", "name": "STEAM BASE", "url": "https://ma06tsu22gt-art.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "無料で遊べますか?", "acceptedAnswer": {"@type": "Answer", "text": "基本無料です。アプリ内課金があります。"}}, {"@type": "Question", "name": "操作は難しいですか?", "acceptedAnswer": {"@type": "Answer", "text": "攻撃は自動です。艦の位置と向き、艦載機を出すタイミングを決めて戦います。オートと2倍速もあります。"}}, {"@type": "Question", "name": "iPhone（iOS）でも遊べますか?", "acceptedAnswer": {"@type": "Answer", "text": "現在は Android 版（Google Play）のみです。App Store（iOS）では配信していません。"}}, {"@type": "Question", "name": "対人戦はありますか?", "acceptedAnswer": {"@type": "Answer", "text": "対人戦はありません。敵はすべてコンピューターです。"}}]}</script>
+<style>
+:root { --bg:#0a1322; --bg2:#0f1c33; --panel:#13223d; --line:rgba(138,172,255,.18); --ink:#eaf0ff; --muted:#a3b2d1; --accent:#8aacff; --accent2:#ffb454; --white:#fff; color-scheme:dark; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); line-height:1.85; font-family:"Segoe UI",system-ui,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif; -webkit-font-smoothing:antialiased; }
+html[data-lang="ja"] [lang="en"], html[data-lang="ja"] [lang="zh-Hant"], html[data-lang="ja"] [lang="zh-Hans"], html[data-lang="ja"] [lang="ko"] { display: none; }
+html[data-lang="en"] [lang="ja"], html[data-lang="en"] [lang="zh-Hant"], html[data-lang="en"] [lang="zh-Hans"], html[data-lang="en"] [lang="ko"] { display: none; }
+html[data-lang="zh-Hant"] [lang="ja"], html[data-lang="zh-Hant"] [lang="en"], html[data-lang="zh-Hant"] [lang="zh-Hans"], html[data-lang="zh-Hant"] [lang="ko"] { display: none; }
+html[data-lang="zh-Hans"] [lang="ja"], html[data-lang="zh-Hans"] [lang="en"], html[data-lang="zh-Hans"] [lang="zh-Hant"], html[data-lang="zh-Hans"] [lang="ko"] { display: none; }
+html[data-lang="ko"] [lang="ja"], html[data-lang="ko"] [lang="en"], html[data-lang="ko"] [lang="zh-Hant"], html[data-lang="ko"] [lang="zh-Hans"] { display: none; }
+html:not([data-lang]) [lang="en"], html:not([data-lang]) [lang="zh-Hant"], html:not([data-lang]) [lang="zh-Hans"], html:not([data-lang]) [lang="ko"] { display: none; }
+.lang select { background: none; border: 0; color: var(--ink); font: inherit; font-size: .8rem; padding: 4px 8px; cursor: pointer; outline-offset: 2px; }
+.lang option { color: #eaf0ff; background: #13223d; }
+a { color:var(--accent); }
+img { max-width:100%; display:block; }
+.wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+header.top { position:sticky; top:0; z-index:10; backdrop-filter:blur(10px); background:rgba(10,19,34,.8); border-bottom:1px solid var(--line); }
+header.top .wrap { display:flex; align-items:center; gap:16px; height:58px; }
+.brand { display:flex; align-items:center; gap:10px; color:var(--white); text-decoration:none; font-weight:700; letter-spacing:.06em; }
+.brand img { width:30px; height:30px; border-radius:50%; }
+.crumb { color:var(--muted); font-size:.85rem; margin-left:auto; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.crumb a { color:var(--muted); }
+.lang { display:flex; border:1px solid var(--line); border-radius:999px; overflow:hidden; flex:none; }
+.lang button { background:none; border:0; color:var(--muted); font:inherit; font-size:.8rem; padding:4px 11px; cursor:pointer; }
+.hero { position:relative; overflow:hidden; }
+.hero .bg { position:absolute; inset:0; background-size:cover; background-position:center; filter:blur(28px) brightness(.45); transform:scale(1.15); }
+.hero .wrap { position:relative; display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:center; padding-top:56px; padding-bottom:56px; }
+.hero .key { border-radius:16px; overflow:hidden; border:1px solid var(--line); box-shadow:0 24px 60px rgba(0,0,0,.5); }
+.hero .key img { width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; }
+.hero .id { display:flex; gap:16px; align-items:center; }
+.hero .id img { width:84px; height:84px; border-radius:20px; box-shadow:0 8px 24px rgba(0,0,0,.45); flex:none; }
+.hero h1 { margin:0; font-size:clamp(1.6rem,4vw,2.4rem); line-height:1.25; color:var(--white); }
+.chip { display:inline-block; font-size:.78rem; color:var(--accent); border:1px solid var(--line); border-radius:999px; padding:0 10px; margin-top:6px; background:rgba(10,19,34,.5); }
+.hero p.lead { color:#d3dcf2; margin:18px 0 22px; }
+.cta { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.btn { display:inline-flex; align-items:center; gap:8px; padding:11px 20px; border-radius:10px; border:1px solid var(--line); color:var(--ink); text-decoration:none; font-weight:700; }
+.btn.primary { background:var(--accent); color:#0a1322; border-color:var(--accent); }
+.btn svg { width:16px; height:16px; fill:currentColor; }
+.note { color:var(--muted); font-size:.82rem; }
+section { padding:56px 0; }
+section.alt { background:var(--bg2); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+h2 { font-size:1.5rem; color:var(--white); margin:0 0 20px; }
+.gallery { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:10px; }
+.gallery img { height:360px; width:auto; border-radius:12px; border:1px solid var(--line); scroll-snap-align:start; flex:none; }
+.video { position:relative; aspect-ratio:16/9; border-radius:14px; overflow:hidden; border:1px solid var(--line); background:#000; }
+.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.desc { max-width:760px; }
+.desc h3 { color:var(--accent2); font-size:1.05rem; margin:28px 0 6px; }
+.desc p { margin:0 0 10px; }
+.desc ul { margin:0 0 10px; padding-left:1.3em; }
+.desc li { margin:2px 0; }
+.faq details { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin:0 0 10px; max-width:760px; }
+.faq summary { cursor:pointer; font-weight:700; color:var(--white); }
+.faq p { margin:8px 0 0; color:var(--muted); }
+.others { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:12px; }
+.other { display:flex; gap:12px; align-items:center; padding:12px; border-radius:12px; background:var(--panel); border:1px solid var(--line); color:var(--ink); text-decoration:none; font-size:.92rem; }
+.other img { width:44px; height:44px; border-radius:11px; flex:none; }
+.other:hover { border-color:var(--accent); }
+footer { padding:30px 0 44px; color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); }
+footer .wrap { display:flex; flex-wrap:wrap; gap:10px 22px; }
+footer a { color:var(--muted); }
+@media (max-width:820px) {
+  .hero .wrap { grid-template-columns:1fr; padding-top:32px; padding-bottom:36px; }
+  .crumb { display:none; }
+  .lang { margin-left:auto; }
+  .gallery img { height:260px; }
+  section { padding:44px 0; }
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://ma06tsu22gt-art.github.io/"><img src="../../img/sb.png" alt="">STEAM BASE</a>
+  <nav class="crumb"><a href="https://ma06tsu22gt-art.github.io/"><span lang="ja">トップ</span><span lang="en">Home</span><span lang="zh-Hant">首頁</span><span lang="zh-Hans">首页</span><span lang="ko">홈</span></a> › <a href="https://ma06tsu22gt-art.github.io/#works"><span lang="ja">作品</span><span lang="en">Works</span><span lang="zh-Hant">作品</span><span lang="zh-Hans">作品</span><span lang="ko">작품</span></a> › <span lang="ja">ヴェスタ・コール</span><span lang="en">Vesta Call</span><span lang="zh-Hant">維斯塔呼叫</span><span lang="zh-Hans">维斯塔呼叫</span><span lang="ko">베스타 콜</span></nav>
+  <div class="lang" role="group" aria-label="Language"><select aria-label="Language"><option value="ja">日本語</option><option value="en">English</option><option value="zh-Hant">繁體中文</option><option value="zh-Hans">简体中文</option><option value="ko">한국어</option></select></div>
+</div></header>
+<main>
+<section class="hero">
+  <div class="bg" style="background-image:url('../../img/apps/vesta_card.webp')"></div>
+  <div class="wrap">
+    <div>
+      <div class="id"><img src="../../img/apps/vesta_icon.png" alt="" width="84" height="84">
+        <div><h1><span lang="ja">ヴェスタ・コール</span><span lang="en">Vesta Call</span><span lang="zh-Hant">維斯塔呼叫</span><span lang="zh-Hans">维斯塔呼叫</span><span lang="ko">베스타 콜</span></h1><span class="chip"><span lang="ja">3D宇宙戦闘</span><span lang="en">3D space combat</span><span lang="zh-Hant">3D宇宙戰鬥</span><span lang="zh-Hans">3D宇宙战斗</span><span lang="ko">3D 우주 전투</span></span></div></div>
+      <p class="lead"><span lang="ja">最後に残った旧式の航空戦艦を操り、艦載機と仲間のクルーで機械艦隊に立ち向かう3D宇宙戦闘。（Android のみ・基本無料）</span><span lang="en">Command the last old battleship-carrier and its crew in 3D space fleet combat. (Android only, free to play)</span><span lang="zh-Hant">駕駛最後一艘舊式航空戰艦，率領艦載機與夥伴船員，迎戰機械艦隊的3D宇宙戰鬥。（僅限 Android・基本免費）</span><span lang="zh-Hans">驾驶最后一艘旧式航空战舰，率领舰载机与伙伴舰员，迎战机械舰队的3D宇宙战斗。（仅限 Android・基本免费）</span><span lang="ko">마지막으로 남은 구식 항공전함을 몰고, 함재기와 동료 크루로 기계 함대에 맞서는 3D 우주 전투. (Android만 제공・기본 무료)</span></p>
+      <div class="cta">
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.mashi.vestacall&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dapp_page" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l16-9.2c.4-.2.4-.9 0-1.1l-16-9.3c-.4-.2-.9.1-.9.6z"/></svg><span lang="ja">Google Play で無料ダウンロード</span><span lang="en">Get it free on Google Play</span><span lang="zh-Hant">在 Google Play 免費下載</span><span lang="zh-Hans">在 Google Play 免费下载</span><span lang="ko">Google Play에서 무료 다운로드</span></a>
+        <span class="note"><span lang="ja">Android 版のみ（App Store／iOS では未配信）</span><span lang="en">Android only (not on the App Store / iOS)</span><span lang="zh-Hant">僅限 Android 版（App Store／iOS 尚未推出）</span><span lang="zh-Hans">仅限 Android 版（App Store／iOS 尚未推出）</span><span lang="ko">Android 버전만 제공(App Store/iOS에서는 서비스하지 않습니다)</span></span>
+      </div>
+    </div>
+    <div class="key"><img src="../../img/apps/vesta_card.webp" alt="ヴェスタ・コール" width="800" height="500"></div>
+  </div>
+</section>
+<section class="alt"><div class="wrap"><h2><span lang="ja">スクリーンショット</span><span lang="en">Screenshots</span><span lang="zh-Hant">螢幕截圖</span><span lang="zh-Hans">截图</span><span lang="ko">스크린샷</span></h2><div class="gallery"><img src="../../img/apps/vesta/shot1.webp" alt="ヴェスタ・コール スクリーンショット 1" loading="lazy"><img src="../../img/apps/vesta/shot2.webp" alt="ヴェスタ・コール スクリーンショット 2" loading="lazy"><img src="../../img/apps/vesta/shot3.webp" alt="ヴェスタ・コール スクリーンショット 3" loading="lazy"><img src="../../img/apps/vesta/shot4.webp" alt="ヴェスタ・コール スクリーンショット 4" loading="lazy"><img src="../../img/apps/vesta/shot5.webp" alt="ヴェスタ・コール スクリーンショット 5" loading="lazy"><img src="../../img/apps/vesta/shot6.webp" alt="ヴェスタ・コール スクリーンショット 6" loading="lazy"><img src="../../img/apps/vesta/shot7.webp" alt="ヴェスタ・コール スクリーンショット 7" loading="lazy"><img src="../../img/apps/vesta/shot8.webp" alt="ヴェスタ・コール スクリーンショット 8" loading="lazy"></div></div></section>
+
+<section><div class="wrap"><h2><span lang="ja">ヴェスタ・コール はどんなゲーム?</span><span lang="en">What is Vesta Call?</span><span lang="zh-Hant">《維斯塔呼叫》是什麼樣的遊戲？</span><span lang="zh-Hans">《维斯塔呼叫》是什么样的游戏？</span><span lang="ko">베스타 콜은 어떤 게임인가요?</span></h2>
+  <div class="desc"><div lang="ja"><p>艦隊は全滅し、残ったのは旧式の航空戦艦「ヴェスタ」ただ一隻。</p><p>艦の位置と向きを決め、艦載機を発艦させ、正体不明の機械艦隊「ノクス」に反撃する3D宇宙戦闘ゲームです。</p><p>攻撃は自動。勝敗を分けるのは、どこに艦を置き、いつ部隊を出すかという指揮の判断です。</p>
+<p>1回の戦闘は2〜3分。主砲・副砲・機銃・収束砲がそれぞれの射界で撃ち合い、通信の声が戦況に合わせて飛び交います。救った仲間が乗り込むたびに、艦載機の部隊とクルーが増えていきます。</p>
+<h3>主な特長</h3>
+<p><b>位置取りで勝つ艦隊戦</b><br>主砲は艦首の前、副砲は左右、機銃は全周。装甲は後ろほど弱く、敵も同じです。艦首を向けて撃ち合うか、横を向けて副砲も使うか。敵の大技の前には赤い射線が出るので、舵を切ってかわします。小惑星を盾にし、星雲に隠れた敵は偵察機で見つけ出します。</p>
+<p><b>最大6部隊の艦載機を指揮</b><br>戦闘機・爆撃機・偵察機・人型ロボットなど20種類の機体から、部隊ごとに1つを選んで出撃。タップで発艦と帰還、全部隊への指示も切り替えられます。いつ出し、いつ戻すかが腕の見せどころです。</p>
+<p><b>50人のクルーを好きな持ち場に</b><br>主砲・副砲・機銃・機関・収束砲・艦載機司令官の6つの持ち場に、どのクルーでも乗せられます。得意な持ち場に乗せれば力を発揮し、スキルが戦況を変えます。クルーは全員が統合宇宙軍の成人の士官と士官候補生です。</p>
+<p><b>艦と装備を育てる</b><br>武装60種類・艦載機20種類。艦の部位ごとに装備を載せ替え、機関・シールド・収束砲・飛行甲板を強化して、旧式の一隻を戦える艦へ鍛え上げます。</p>
+<p><b>10章100ステージの物語</b><br>殲滅・護衛・突破・防衛・ボス戦の5種類のステージで、星系をまたぐ逃避行と反撃を描きます。通信に割り込む謎の声、そして沈められ続ける艦隊の理由とは。会話はいつでも飛ばせます。</p>
+<p><b>クルーそれぞれの外伝と母港</b><br>SR以上のクルーには、絆を深めると読める外伝があります。戦いの合間には母港でクルーと過ごし、艦内の日常にふれられます。</p>
+<p><b>高難度とレイド</b><br>章をクリアすると、より強い艦隊が待つ高難度に挑めます。巨大な試作艦が現れるレイドでは、弱点を見極めて大きなダメージを狙います。</p>
+<p><b>毎日の遊びで手早く育成</b><br>曜日ステージ、遠征、デイリー任務、ログインボーナスで、資金や素材が毎日たまります。★3を取ったステージは掃討で報酬だけ受け取れるので、短い時間でも育成が進みます。</p>
+<h3>こんな人に</h3>
+<ul><li>宇宙戦艦や艦隊戦が好きな人</li><li>自動の戦闘でも、指揮の判断で勝ちたい人</li><li>キャラクターを育て、物語を少しずつ読み進めたい人</li></ul>
+<p>対人戦はなく、敵はすべてコンピューターです。オートで遊ぶこともでき、2倍速にも対応しています。</p>
+<p>日本語・英語・中国語（繁体字・簡体字）・韓国語に対応しています。</p></div><div lang="en"><p>The fleet is gone. All that remains is Vesta, an old battleship-carrier.</p><p>Choose where the ship stands and where it faces, launch your aircraft, and strike back at the Nox, a mysterious machine fleet, in this 3D space combat game.</p><p>Attacks are automatic. Victory comes down to command: where to position the ship, and when to send out your squadrons.</p>
+<p>Each battle lasts two to three minutes. Main guns, secondary guns, AA guns and the Convergence Cannon fire within their own arcs, while voices on the comms react to every turn of the fight. Each time you rescue allies, new squadrons and crew come aboard.</p>
+<h3>Key features</h3>
+<p><b>Fleet combat won by positioning</b><br>Main guns fire forward, secondary guns to the sides, and AA guns all around. Armor is weakest at the rear, for you and the enemy alike. Face the enemy bow-on, or turn broadside to bring the secondary guns into play? A red firing line warns of each big enemy attack, so steer out of the way. Use asteroids as cover, and send scouts to find enemies hiding in nebulae.</p>
+<p><b>Command up to six squadrons</b><br>Pick one of 20 aircraft types for each squadron, from fighters and bombers to scouts and humanoid frames. Tap to launch and recall, and switch orders for every squadron at once. Knowing when to send them out and when to bring them home is the heart of command.</p>
+<p><b>50 crew members, any post you like</b><br>Assign any crew member to any of six posts: Main Guns, Secondary Guns, AA Guns, Engine, Convergence Cannon, or Carrier Wing Commander. On their specialty post they shine, and their skills can turn a battle around. Every crew member is an adult officer or officer cadet of the United Space Force.</p>
+<p><b>Build up your ship and gear</b><br>60 weapons and 20 aircraft types. Swap equipment on each part of the ship and upgrade the engine, shields, Convergence Cannon and flight deck to turn one old ship into a true warship.</p>
+<p><b>A 10-chapter story across 100 stages</b><br>Five stage types, including annihilation, escort, breakthrough, defense and boss battles, tell a story of escape and counterattack across star systems. Who is the mysterious voice cutting into your comms, and why do the ships keep sinking? Story scenes can be skipped at any time.</p>
+<p><b>Side stories and the home port</b><br>Crew members of SR rank and above have side stories that unlock as your bond grows. Between battles, spend time with the crew at the home port and see daily life aboard.</p>
+<p><b>Hard mode and raids</b><br>Clear a chapter to take on its hard mode, where stronger fleets await. In raids, giant prototype ships appear; find their weak points and aim for big damage.</p>
+<p><b>Quick daily progress</b><br>Weekday stages, expeditions, daily missions and login bonuses bring in funds and materials every day. Stages cleared with 3 stars can be swept to collect their rewards right away, so even a short session moves your ship forward.</p>
+<h3>Recommended for</h3>
+<ul><li>Fans of space battleships and fleet combat</li><li>Players who want automatic battles that are still won by smart command</li><li>Players who enjoy raising characters and following a story step by step</li></ul>
+<p>There is no player-versus-player combat; every enemy is computer-controlled. Auto mode and 2x speed are available.</p>
+<p>Available in Japanese, English, Traditional Chinese, Simplified Chinese and Korean.</p></div><div lang="zh-Hant"><p>艦隊全滅，只剩下舊式航空戰艦「維斯塔」一艘。</p><p>決定艦艇的位置與朝向，派出艦載機，向來歷不明的機械艦隊「諾克斯」展開反擊的3D宇宙戰鬥遊戲。</p><p>攻擊全自動。決定勝負的，是把艦艇擺在哪裡、何時派出部隊的指揮判斷。</p>
+<p>一場戰鬥約2〜3分鐘。主砲、副砲、機槍與收束砲在各自的射界內交火，通訊的聲音隨戰況此起彼落。每救下一批夥伴，艦載機部隊與船員就會增加。</p>
+<h3>主要特色</h3>
+<p><b>靠走位取勝的艦隊戰</b><br>主砲朝艦首前方，副砲朝左右，機槍涵蓋全周。裝甲越往後越薄，敵人也一樣。要用艦首正面對射，還是側身讓副砲也加入？敵人施放大招前會出現紅色射線，轉舵就能避開。利用小行星當掩護，躲在星雲裡的敵人則靠偵察機找出來。</p>
+<p><b>指揮最多6支艦載機部隊</b><br>從戰鬥機、轟炸機、偵察機、人型機等20種機體中，為每支部隊選擇1種出擊。點擊即可起飛與返航，也能切換全部隊的指令。何時派出、何時收回，正是展現本事的地方。</p>
+<p><b>50位船員，隨你安排職位</b><br>主砲、副砲、機槍、機關、收束砲、艦載機司令官，6個職位都能安排任何一位船員。放在擅長的職位就能發揮實力，技能足以扭轉戰局。船員全都是統合宇宙軍的成年軍官與軍官候補生。</p>
+<p><b>培育艦艇與裝備</b><br>武裝60種、艦載機20種。為艦艇各部位更換裝備，強化機關、護盾、收束砲與飛行甲板，把一艘舊艦鍛鍊成能戰鬥的戰艦。</p>
+<p><b>10章100關的故事</b><br>透過殲滅、護衛、突破、防衛、頭目戰5種關卡，描寫跨越星系的逃亡與反擊。插入通訊的神秘聲音，以及艦隊不斷被擊沉的理由是什麼？劇情對話隨時都能跳過。</p>
+<p><b>船員各自的外傳與母港</b><br>SR以上的船員擁有加深羈絆後就能閱讀的外傳。戰鬥之餘，可以在母港與船員相處，看看艦上的日常。</p>
+<p><b>高難度與團隊副本</b><br>通關一章後，就能挑戰有更強艦隊等待的高難度。在巨大試作艦出現的團隊副本中，看準弱點，打出高額傷害。</p>
+<p><b>每日遊玩，快速培育</b><br>曜日關卡、遠征、每日任務與登入獎勵，每天都能累積資金與素材。取得★3的關卡可以掃蕩，直接領取獎勵，短時間也能推進培育。</p>
+<h3>推薦給這樣的你</h3>
+<ul><li>喜歡宇宙戰艦與艦隊戰的人</li><li>即使是自動戰鬥，也想靠指揮判斷取勝的人</li><li>想培育角色、一步步讀下去的人</li></ul>
+<p>沒有玩家對戰，敵人全部由電腦操控。支援自動戰鬥與2倍速。</p>
+<p>支援日文、英文、中文（繁體・簡體）、韓文。</p></div><div lang="zh-Hans"><p>舰队全灭，只剩下旧式航空战舰“维斯塔”一艘。</p><p>决定舰艇的位置与朝向，派出舰载机，向来历不明的机械舰队“诺克斯”展开反击的3D宇宙战斗游戏。</p><p>攻击全自动。决定胜负的，是把舰艇摆在哪里、何时派出部队的指挥判断。</p>
+<p>一场战斗约2〜3分钟。主炮、副炮、机枪与收束炮在各自的射界内交火，通讯的声音随战况此起彼落。每救下一批伙伴，舰载机部队与舰员就会增加。</p>
+<h3>主要特色</h3>
+<p><b>靠走位取胜的舰队战</b><br>主炮朝舰首前方，副炮朝左右，机枪覆盖全周。装甲越往后越薄，敌人也一样。要用舰首正面对射，还是侧身让副炮也加入？敌人释放大招前会出现红色射线，转舵就能避开。利用小行星作掩护，躲在星云里的敌人则靠侦察机找出来。</p>
+<p><b>指挥最多6支舰载机部队</b><br>从战斗机、轰炸机、侦察机、人型机等20种机体中，为每支部队选择1种出击。点击即可起飞与返航，也能切换全部队的指令。何时派出、何时收回，正是展现本事的地方。</p>
+<p><b>50位舰员，随你安排岗位</b><br>主炮、副炮、机枪、机关、收束炮、舰载机司令官，6个岗位都能安排任何一位舰员。放在擅长的岗位就能发挥实力，技能足以扭转战局。舰员全都是统合宇宙军的成年军官与军官候补生。</p>
+<p><b>培养舰艇与装备</b><br>武装60种、舰载机20种。为舰艇各部位更换装备，强化机关、护盾、收束炮与飞行甲板，把一艘旧舰锻炼成能战斗的战舰。</p>
+<p><b>10章100关的故事</b><br>通过歼灭、护卫、突破、防卫、首领战5种关卡，描绘跨越星系的逃亡与反击。插入通讯的神秘声音，以及舰队不断被击沉的理由是什么？剧情对话随时都能跳过。</p>
+<p><b>舰员各自的外传与母港</b><br>SR以上的舰员拥有加深羁绊后就能阅读的外传。战斗之余，可以在母港与舰员相处，看看舰上的日常。</p>
+<p><b>高难度与团队副本</b><br>通关一章后，就能挑战有更强舰队等待的高难度。在巨大试作舰出现的团队副本中，看准弱点，打出高额伤害。</p>
+<p><b>每日游玩，快速培养</b><br>曜日关卡、远征、每日任务与登录奖励，每天都能积累资金与素材。取得★3的关卡可以扫荡，直接领取奖励，短时间也能推进培养。</p>
+<h3>推荐给这样的你</h3>
+<ul><li>喜欢宇宙战舰与舰队战的人</li><li>即使是自动战斗，也想靠指挥判断取胜的人</li><li>想培养角色、一步步读下去的人</li></ul>
+<p>没有玩家对战，敌人全部由电脑操控。支持自动战斗与2倍速。</p>
+<p>支持日文、英文、中文（繁体・简体）、韩文。</p></div><div lang="ko"><p>함대는 전멸했고, 남은 것은 구식 항공전함 &#x27;베스타&#x27; 단 한 척.</p><p>함선의 위치와 방향을 정하고, 함재기를 발진시켜, 정체불명의 기계 함대 &#x27;녹스&#x27;에 반격하는 3D 우주 전투 게임입니다.</p><p>공격은 자동. 승패를 가르는 것은 함선을 어디에 두고, 언제 부대를 내보낼지 정하는 지휘의 판단입니다.</p>
+<p>한 번의 전투는 2~3분. 주포·부포·기총·수속포가 각자의 사계로 맞서 쏘고, 전황에 맞춰 통신의 목소리가 오갑니다. 구해 낸 동료가 탈 때마다 함재기 부대와 크루가 늘어 갑니다.</p>
+<h3>주요 특징</h3>
+<p><b>위치 선정으로 이기는 함대전</b><br>주포는 함수 앞, 부포는 좌우, 기총은 전방위. 장갑은 뒤로 갈수록 약하고, 적도 마찬가지입니다. 함수를 돌려 맞서 쏠지, 옆으로 서서 부포까지 쓸지. 적의 큰 기술 앞에는 붉은 사선이 나타나니 키를 돌려 피하세요. 소행성을 방패로 삼고, 성운에 숨은 적은 정찰기로 찾아냅니다.</p>
+<p><b>최대 6부대의 함재기 지휘</b><br>전투기·폭격기·정찰기·인간형 로봇 등 20종의 기체 중에서 부대마다 하나를 골라 출격합니다. 탭으로 발진과 귀환, 전 부대 지시도 바꿀 수 있습니다. 언제 내보내고 언제 불러들일지가 실력의 차이입니다.</p>
+<p><b>50명의 크루를 원하는 위치에</b><br>주포·부포·기총·기관·수속포·함재기 사령관의 6개 위치에 어떤 크루든 배치할 수 있습니다. 특기 위치에 앉히면 힘을 발휘하고, 스킬이 전황을 바꿉니다. 크루는 모두 통합우주군의 성인 장교와 사관 후보생입니다.</p>
+<p><b>함선과 장비 육성</b><br>무장 60종·함재기 20종. 함선의 부위마다 장비를 바꿔 달고, 기관·실드·수속포·비행 갑판을 강화해 구식 한 척을 싸울 수 있는 함선으로 단련합니다.</p>
+<p><b>10장 100스테이지의 이야기</b><br>섬멸·호위·돌파·방어·보스전의 5가지 스테이지로, 성계를 넘나드는 도피행과 반격을 그립니다. 통신에 끼어드는 수수께끼의 목소리, 그리고 함대가 계속 가라앉는 이유는? 대화는 언제든 건너뛸 수 있습니다.</p>
+<p><b>크루별 외전과 모항</b><br>SR 이상의 크루에게는 유대가 깊어지면 읽을 수 있는 외전이 있습니다. 전투 사이에는 모항에서 크루와 시간을 보내며 함내의 일상을 엿볼 수 있습니다.</p>
+<p><b>고난도와 레이드</b><br>장을 클리어하면 더 강한 함대가 기다리는 고난도에 도전할 수 있습니다. 거대한 시작함이 나타나는 레이드에서는 약점을 간파해 큰 피해를 노립니다.</p>
+<p><b>매일의 플레이로 빠르게 육성</b><br>요일 스테이지, 원정, 일일 임무, 로그인 보너스로 자금과 소재가 매일 쌓입니다. ★3을 받은 스테이지는 소탕으로 보상만 받을 수 있어, 짧은 시간에도 육성이 진행됩니다.</p>
+<h3>이런 분께 추천</h3>
+<ul><li>우주전함과 함대전을 좋아하는 분</li><li>자동 전투라도 지휘의 판단으로 이기고 싶은 분</li><li>캐릭터를 키우며 이야기를 조금씩 읽어 나가고 싶은 분</li></ul>
+<p>대인전은 없으며, 적은 모두 컴퓨터입니다. 오토 플레이와 2배속을 지원합니다.</p>
+<p>일본어·영어·중국어(번체·간체)·한국어를 지원합니다.</p></div></div>
+  <div class="cta" style="margin-top:24px"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.mashi.vestacall&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dapp_page" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l16-9.2c.4-.2.4-.9 0-1.1l-16-9.3c-.4-.2-.9.1-.9.6z"/></svg><span lang="ja">Google Play で見る</span><span lang="en">View on Google Play</span><span lang="zh-Hant">在 Google Play 上查看</span><span lang="zh-Hans">在 Google Play 上查看</span><span lang="ko">Google Play에서 보기</span></a></div>
+</div></section>
+<section class="faq alt"><div class="wrap"><h2><span lang="ja">よくある質問</span><span lang="en">FAQ</span><span lang="zh-Hant">常見問題</span><span lang="zh-Hans">常见问题</span><span lang="ko">자주 묻는 질문</span></h2>
+  <details><summary><span lang="ja">無料で遊べますか?</span><span lang="en">Is it free?</span><span lang="zh-Hant">可以免費玩嗎？</span><span lang="zh-Hans">可以免费玩吗？</span><span lang="ko">무료로 즐길 수 있나요?</span></summary><p><span lang="ja">基本無料です。アプリ内課金があります。</span><span lang="en">Yes, it is free to play, with in-app purchases.</span><span lang="zh-Hant">基本免費，含有應用程式內購買。</span><span lang="zh-Hans">基本免费，含有应用内购买。</span><span lang="ko">기본 무료이며, 앱 내 구매가 있습니다.</span></p></details><details><summary><span lang="ja">操作は難しいですか?</span><span lang="en">Is it hard to control?</span><span lang="zh-Hant">操作困難嗎？</span><span lang="zh-Hans">操作难吗？</span><span lang="ko">조작이 어렵나요?</span></summary><p><span lang="ja">攻撃は自動です。艦の位置と向き、艦載機を出すタイミングを決めて戦います。オートと2倍速もあります。</span><span lang="en">Attacks are automatic. You decide where the ship stands and faces, and when to launch aircraft. Auto mode and 2x speed are available.</span><span lang="zh-Hant">攻擊全自動。你只需決定艦艇的位置與朝向，以及派出艦載機的時機。也有自動模式與2倍速。</span><span lang="zh-Hans">攻击全自动。你只需决定舰艇的位置与朝向，以及派出舰载机的时机。也有自动模式与2倍速。</span><span lang="ko">공격은 자동입니다. 함선의 위치와 방향, 함재기를 내보낼 때를 정해 싸웁니다. 자동 모드와 2배속도 있습니다.</span></p></details><details><summary><span lang="ja">iPhone（iOS）でも遊べますか?</span><span lang="en">Is it on iPhone (iOS)?</span><span lang="zh-Hant">iPhone（iOS）也能玩嗎？</span><span lang="zh-Hans">iPhone（iOS）也能玩吗？</span><span lang="ko">iPhone(iOS)에서도 즐길 수 있나요?</span></summary><p><span lang="ja">現在は Android 版（Google Play）のみです。App Store（iOS）では配信していません。</span><span lang="en">Not at the moment — it is only on Android (Google Play), not on the App Store.</span><span lang="zh-Hant">目前僅提供 Android 版（Google Play），App Store（iOS）上沒有上架。</span><span lang="zh-Hans">目前仅提供 Android 版（Google Play），App Store（iOS）上没有上架。</span><span lang="ko">현재는 Android 버전(Google Play)만 제공합니다. App Store(iOS)에서는 서비스하지 않습니다.</span></p></details><details><summary><span lang="ja">対人戦はありますか?</span><span lang="en">Is there PvP?</span><span lang="zh-Hant">有對戰其他玩家嗎？</span><span lang="zh-Hans">有对战其他玩家吗？</span><span lang="ko">PvP가 있나요?</span></summary><p><span lang="ja">対人戦はありません。敵はすべてコンピューターです。</span><span lang="en">No. All enemies are computer-controlled.</span><span lang="zh-Hant">沒有。敵人全部由電腦控制。</span><span lang="zh-Hans">没有。敌人全部由电脑控制。</span><span lang="ko">없습니다. 적은 모두 컴퓨터입니다.</span></p></details>
+</div></section>
+<section><div class="wrap"><h2><span lang="ja">STEAM BASE のほかの作品</span><span lang="en">More from STEAM BASE</span><span lang="zh-Hant">STEAM BASE 的其他作品</span><span lang="zh-Hans">STEAM BASE 的其他作品</span><span lang="ko">STEAM BASE의 다른 작품</span></h2><div class="others"><a class="other" href="https://ma06tsu22gt-art.github.io/apps/tasogare/"><img src="../../img/apps/tasogare_icon.png" alt="" width="44" height="44" loading="lazy"><span>黄昏を追う町</span></a><a class="other" href="https://ma06tsu22gt-art.github.io/apps/nekotower/"><img src="../../img/apps/nekotower_icon.png" alt="" width="44" height="44" loading="lazy"><span>ねこタワー - ぐにゃぐにゃ猫積み</span></a><a class="other" href="https://ma06tsu22gt-art.github.io/lanternstarsea/"><img src="../../img/apps/lantern_icon.png" alt="" width="44" height="44" loading="lazy"><span>星海のランタン</span></a><a class="other" href="https://ma06tsu22gt-art.github.io/apps/starfall/"><img src="../../img/apps/starfall_icon.png" alt="" width="44" height="44" loading="lazy"><span>STARFALL SURVIVOR</span></a><a class="other" href="https://ma06tsu22gt-art.github.io/apps/stonecrown/"><img src="../../img/apps/stonecrown_icon.png" alt="" width="44" height="44" loading="lazy"><span>Stonecrown 石と王冠</span></a><a class="other" href="https://ma06tsu22gt-art.github.io/apps/novaforge/"><img src="../../img/apps/novaforge_icon.png" alt="" width="44" height="44" loading="lazy"><span>NOVA FORGE</span></a><a class="other" href="https://ma06tsu22gt-art.github.io/apps/dropmerge/"><img src="../../img/apps/dropmerge_icon.png" alt="" width="44" height="44" loading="lazy"><span>DropMerge - しずく合流パズル</span></a><a class="other" href="https://ma06tsu22gt-art.github.io/apps/shipbuilder/"><img src="../../img/apps/shipbuilder_icon.png" alt="" width="44" height="44" loading="lazy"><span>星組み造船所</span></a><a class="other" href="https://ma06tsu22gt-art.github.io/apps/blockspace/"><img src="../../img/apps/blockspace_icon.png" alt="" width="44" height="44" loading="lazy"><span>Block Space Roguelite</span></a><a class="other" href="https://ma06tsu22gt-art.github.io/apps/makikomi/"><img src="../../img/apps/makikomi_icon.png" alt="" width="44" height="44" loading="lazy"><span>巻き込みおじさん</span></a><a class="other" href="https://ma06tsu22gt-art.github.io/hodohodo/"><img src="../../img/apps/hodohodo_icon.png" alt="" width="44" height="44" loading="lazy"><span>HodoHodo ほどほど記録</span></a><a class="other" href="https://ma06tsu22gt-art.github.io/yokatta/"><img src="../../img/apps/yokatta_icon.png" alt="" width="44" height="44" loading="lazy"><span>ヨカッタ 1行日記</span></a></div></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 STEAM BASE</span><a href="https://ma06tsu22gt-art.github.io/"><span lang="ja">トップへ</span><span lang="en">Home</span><span lang="zh-Hant">首頁</span><span lang="zh-Hans">首页</span><span lang="ko">홈</span></a><a href="https://ma06tsu22gt-art.github.io/vestacall/privacy"><span lang="ja">プライバシーポリシー</span><span lang="en">Privacy policy</span><span lang="zh-Hant">隱私權政策</span><span lang="zh-Hans">隐私政策</span><span lang="ko">개인정보 처리방침</span></a><a href="mailto:steam.base777@gmail.com">steam.base777@gmail.com</a><a href="https://note.com/steambase_dev" target="_blank" rel="noopener">note</a><a href="https://www.youtube.com/@Steam-Base" target="_blank" rel="noopener">YouTube</a></div></footer>
+<script>
+(function () {
+  var root = document.documentElement, KEY = 'sb-lang';
+  function setLang(l) { root.setAttribute('data-lang', l); root.lang = l; try { localStorage.setItem(KEY, l); } catch (e) {} }
+  var saved = null; try { saved = localStorage.getItem(KEY); } catch (e) {}
+  function pick() {
+    var s = (navigator.language || 'ja').toLowerCase();
+    if (s.indexOf('ja') === 0) return 'ja';
+    if (s.indexOf('ko') === 0) return 'ko';
+    if (s.indexOf('zh') === 0) return /hant|tw|hk|mo/.test(s) ? 'zh-Hant' : 'zh-Hans';
+    return 'en';
+  }
+  var box = document.querySelector('.lang select');
+  setLang(saved && box.querySelector('option[value="' + saved + '"]') ? saved : pick());
+  box.value = root.getAttribute('data-lang');
+  box.addEventListener('change', function () { setLang(box.value); });
+})();
+</script>
+</body>
+</html>
